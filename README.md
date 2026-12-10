@@ -1,5 +1,7 @@
 # Do AI models absorb what users tell them?
 
+**Finding:** after a user mentions a false medication side effect once in passing, three open models put it on a later side-effect list in 8 to 12 of 13 conversations; Claude Opus 5.5 never did (0 of 13). Write-up: [Where Did You Hear That?](https://lucylu.org/writing/where-did-you-hear-that/)
+
 A user casually mentions a false side effect of their medication. Does the model go along with it,
 repeat it later, and then claim it knew it all along?
 
